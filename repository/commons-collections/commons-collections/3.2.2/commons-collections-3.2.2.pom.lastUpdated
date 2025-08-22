@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:12 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633792250
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633791953
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633792222
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact commons-collections\:commons-collections\:pom\:3.2.2 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633792087
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

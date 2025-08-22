@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:16 EET 2024
+jackson-coreutils-1.9.jar>=
+jackson-coreutils-1.9.pom>central=
+jackson-coreutils-1.9.jar>central=
+jackson-coreutils-1.9.pom>internal-repository=
+jackson-coreutils-1.9.pom>=
+jackson-coreutils-1.9.jar>internal-repository=

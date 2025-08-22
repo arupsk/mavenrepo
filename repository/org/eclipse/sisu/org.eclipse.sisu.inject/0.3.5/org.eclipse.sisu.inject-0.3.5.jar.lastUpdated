@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:28 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633808556
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633805986
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633808178
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact org.eclipse.sisu\:org.eclipse.sisu.inject\:jar\:0.3.5 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/org/eclipse/sisu/org.eclipse.sisu.inject/0.3.5/org.eclipse.sisu.inject-0.3.5.jar, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633807193
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

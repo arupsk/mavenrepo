@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:42 EET 2024
+mule-connector-commons-2.1.0.jar>=
+mule-connector-commons-2.1.0.pom>=

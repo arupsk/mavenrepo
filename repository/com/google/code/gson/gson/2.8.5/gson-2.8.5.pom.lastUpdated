@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:17 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633797148
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633796855
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633797114
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact com.google.code.gson\:gson\:pom\:2.8.5 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/com/google/code/gson/gson/2.8.5/gson-2.8.5.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633796985
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

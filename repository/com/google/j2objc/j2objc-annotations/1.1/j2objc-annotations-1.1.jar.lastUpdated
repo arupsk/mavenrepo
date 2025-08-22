@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:28 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633808558
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633805988
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633808179
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact com.google.j2objc\:j2objc-annotations\:jar\:1.1 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633807194
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

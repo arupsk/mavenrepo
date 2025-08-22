@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:21 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633801010
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633800719
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633800987
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact org.iq80.snappy\:snappy\:pom\:0.4 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/org/iq80/snappy/snappy/0.4/snappy-0.4.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633800856
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

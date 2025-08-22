@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:18 EET 2024
+jakarta.mail-1.6.3.pom>=
+jakarta.mail-1.6.3.jar>internal-repository=
+jakarta.mail-1.6.3.pom>internal-repository=
+jakarta.mail-1.6.3.pom>central=
+jakarta.mail-1.6.3.jar>=
+jakarta.mail-1.6.3.jar>central=

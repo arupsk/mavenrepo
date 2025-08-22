@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jul 29 14:53:28 EEST 2025
+maven-artifact-transfer-0.13.1.jar>internal-repository=
+maven-artifact-transfer-0.13.1.pom>internal-repository=
+maven-artifact-transfer-0.13.1.jar>central=
+maven-artifact-transfer-0.13.1.pom>central=

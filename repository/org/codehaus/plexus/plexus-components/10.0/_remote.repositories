@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:42 EET 2024
+plexus-components-10.0.pom>=
+plexus-components-10.0.pom>internal-repository=
+plexus-components-10.0.pom>central=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:46 EET 2024
+xmlschema-core-2.2.1.pom>central=
+xmlschema-core-2.2.1.jar>=
+xmlschema-core-2.2.1.pom>=
+xmlschema-core-2.2.1.pom>internal-repository=

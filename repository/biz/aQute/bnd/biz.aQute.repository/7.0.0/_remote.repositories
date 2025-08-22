@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:10 EET 2024
+biz.aQute.repository-7.0.0.jar>=
+biz.aQute.repository-7.0.0.pom>=

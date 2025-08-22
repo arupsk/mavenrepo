@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:39 EET 2024
+Saxon-HE-10.8.jar>=
+Saxon-HE-10.8-xqj.jar>=
+Saxon-HE-10.8.pom>=

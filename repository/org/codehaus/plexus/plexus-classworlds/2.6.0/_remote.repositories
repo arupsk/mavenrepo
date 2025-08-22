@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:42 EET 2024
+plexus-classworlds-2.6.0.jar>internal-repository=
+plexus-classworlds-2.6.0.pom>central=
+plexus-classworlds-2.6.0.pom>=
+plexus-classworlds-2.6.0.jar>=
+plexus-classworlds-2.6.0.pom>internal-repository=
+plexus-classworlds-2.6.0.jar>central=

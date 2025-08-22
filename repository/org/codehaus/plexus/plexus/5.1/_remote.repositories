@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:21:01 EET 2024
+plexus-5.1.pom>internal-repository=
+plexus-5.1.pom>=
+plexus-5.1.pom>central=

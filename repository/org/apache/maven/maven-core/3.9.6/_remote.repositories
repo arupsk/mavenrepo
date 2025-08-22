@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:38 EET 2024
+maven-core-3.9.6.pom>=
+maven-core-3.9.6.jar>=
+maven-core-3.9.6.pom>central=

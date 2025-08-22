@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:52:21 UTC 2025
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1742428341437
+/home/gradle/.m2/repository/.error=Could not transfer artifact jakarta.activation\:jakarta.activation-api\:pom\:1.2.2 from/to local-as-remote (/home/gradle/.m2/repository/)\: Cannot access /home/gradle/.m2/repository/ with type default using the available connector factories\: BasicRepositoryConnectorFactory
+@default-local-as-remote-/home/gradle/.m2/repository/.lastUpdated=1742428341427
+https\://repository.mulesoft.org/releases/.lastUpdated=1742428341426

@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:32 EET 2024
+re2j-1.3.pom>central=
+re2j-1.3.pom>internal-repository=
+re2j-1.3.jar>central=
+re2j-1.3.jar>internal-repository=
+re2j-1.3.pom>=
+re2j-1.3.jar>=

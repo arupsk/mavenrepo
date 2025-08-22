@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:47 EET 2024
+maven-plugin-api-3.2.5.pom>internal-repository=
+maven-plugin-api-3.2.5.pom>=
+maven-plugin-api-3.2.5.pom>central=

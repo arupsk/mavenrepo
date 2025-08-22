@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:02 EET 2024
+mule-service-http-1.10.0.pom>=
+mule-service-http-1.10.0-mule-service.jar>=

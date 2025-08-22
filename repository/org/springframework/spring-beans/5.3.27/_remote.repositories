@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:42 EET 2024
+spring-beans-5.3.27.pom>=
+spring-beans-5.3.27.jar>central=
+spring-beans-5.3.27.jar>=

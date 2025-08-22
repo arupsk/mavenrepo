@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:53:10 UTC 2025
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1742428384270
+@default-nexus3-https\://nexus3.build.msap.io/repository/maven-all/.lastUpdated=1742428377501
+https\://repository.mulesoft.org/releases/.lastUpdated=1742428390060
+https\://nexus3.build.msap.io/repository/maven-all/.error=Could not transfer artifact org.mule.commons\:atlantic\:jar\:2.0.1 from/to nexus3 (https\://nexus3.build.msap.io/repository/maven-all/)\: status code\: 401, reason phrase\: Unauthorized (401)
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

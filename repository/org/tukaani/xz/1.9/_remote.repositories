@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:57 EET 2024
+xz-1.9.jar>=
+xz-1.9.jar>internal-repository=
+xz-1.9.pom>=
+xz-1.9.pom>internal-repository=
+xz-1.9.pom>central=
+xz-1.9.jar>central=

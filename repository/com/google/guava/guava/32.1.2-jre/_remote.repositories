@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:32 EET 2024
+guava-32.1.2-jre.jar>central=
+guava-32.1.2-jre.jar>=
+guava-32.1.2-jre.pom>=

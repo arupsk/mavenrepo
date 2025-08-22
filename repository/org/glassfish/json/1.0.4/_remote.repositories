@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:07 EET 2024
+json-1.0.4.pom>=
+json-1.0.4.pom>internal-repository=
+json-1.0.4.pom>central=

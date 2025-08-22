@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:02:55 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633775759
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633775471
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633775732
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact com.google.code.findbugs\:jsr305\:pom\:3.0.2 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633775601
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

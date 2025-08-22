@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:11 EET 2024
+surefire-booter-3.1.2.jar>internal-repository=
+surefire-booter-3.1.2.jar>central=
+surefire-booter-3.1.2.jar>=
+surefire-booter-3.1.2.pom>=
+surefire-booter-3.1.2.pom>internal-repository=
+surefire-booter-3.1.2.pom>central=

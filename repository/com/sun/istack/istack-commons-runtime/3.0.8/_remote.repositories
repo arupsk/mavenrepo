@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:37 EET 2024
+istack-commons-runtime-3.0.8.jar>central=
+istack-commons-runtime-3.0.8.pom>=
+istack-commons-runtime-3.0.8.pom>central=
+istack-commons-runtime-3.0.8.pom>internal-repository=
+istack-commons-runtime-3.0.8.jar>=
+istack-commons-runtime-3.0.8.jar>internal-repository=

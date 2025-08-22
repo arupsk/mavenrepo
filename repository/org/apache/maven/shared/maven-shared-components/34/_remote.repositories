@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:25 EET 2024
+maven-shared-components-34.pom>=
+maven-shared-components-34.pom>internal-repository=
+maven-shared-components-34.pom>central=

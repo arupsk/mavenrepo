@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Jan 02 11:28:21 EET 2025
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1735810099625
+https\://maven.anypoint.mulesoft.com/api/v3/maven/.error=Could not transfer artifact 2710af83-13b6-482f-97e7-03c30a20c26d\:sapi-radar-v1\:zip\:raml\:1.0.0 from/to anypoint-exchange-v3 (https\://maven.anypoint.mulesoft.com/api/v3/maven)\: authentication failed for https\://maven.anypoint.mulesoft.com/api/v3/maven/2710af83-13b6-482f-97e7-03c30a20c26d/sapi-radar-v1/1.0.0/sapi-radar-v1-1.0.0-raml.zip, status\: 401 Unauthorized
+https\://repo.maven.apache.org/maven2/.error=
+@default-anypoint-exchange-v3-https\://maven.anypoint.mulesoft.com/api/v3/maven/.lastUpdated=1735810101328
+https\://repository.mulesoft.org/releases/.lastUpdated=1735629733929

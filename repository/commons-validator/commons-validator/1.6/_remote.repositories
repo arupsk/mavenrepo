@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:44 EET 2024
+commons-validator-1.6.jar>=
+commons-validator-1.6.pom>central=
+commons-validator-1.6.jar>central=
+commons-validator-1.6.pom>=
+commons-validator-1.6.pom>internal-repository=
+commons-validator-1.6.jar>internal-repository=

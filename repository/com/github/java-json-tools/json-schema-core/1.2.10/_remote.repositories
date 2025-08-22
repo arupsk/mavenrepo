@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:14 EET 2024
+json-schema-core-1.2.10.pom>internal-repository=
+json-schema-core-1.2.10.jar>internal-repository=
+json-schema-core-1.2.10.jar>central=
+json-schema-core-1.2.10.jar>=
+json-schema-core-1.2.10.pom>=
+json-schema-core-1.2.10.pom>central=

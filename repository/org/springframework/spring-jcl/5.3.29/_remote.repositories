@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:39 EET 2024
+spring-jcl-5.3.29.pom>=
+spring-jcl-5.3.29.jar>central=
+spring-jcl-5.3.29.pom>central=
+spring-jcl-5.3.29.jar>=

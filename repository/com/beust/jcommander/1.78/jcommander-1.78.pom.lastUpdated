@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:52:17 UTC 2025
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1742428337977
+/home/gradle/.m2/repository/.error=Could not transfer artifact com.beust\:jcommander\:pom\:1.78 from/to local-as-remote (/home/gradle/.m2/repository/)\: Cannot access /home/gradle/.m2/repository/ with type default using the available connector factories\: BasicRepositoryConnectorFactory
+@default-local-as-remote-/home/gradle/.m2/repository/.lastUpdated=1742428337962
+https\://repository.mulesoft.org/releases/.lastUpdated=1742428337962

@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:14 EET 2024
+re2j-1.7.jar>=
+re2j-1.7.pom>=

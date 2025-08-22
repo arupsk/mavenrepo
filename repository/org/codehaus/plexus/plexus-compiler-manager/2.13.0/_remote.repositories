@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:16 EET 2024
+plexus-compiler-manager-2.13.0.jar>=
+plexus-compiler-manager-2.13.0.jar>internal-repository=
+plexus-compiler-manager-2.13.0.pom>=
+plexus-compiler-manager-2.13.0.pom>internal-repository=
+plexus-compiler-manager-2.13.0.pom>central=
+plexus-compiler-manager-2.13.0.jar>central=

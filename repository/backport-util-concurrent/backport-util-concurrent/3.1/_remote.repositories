@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jul 29 14:56:42 EEST 2025
+backport-util-concurrent-3.1.jar>internal-repository=
+backport-util-concurrent-3.1.pom>internal-repository=
+backport-util-concurrent-3.1.pom>central=

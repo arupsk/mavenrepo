@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:16 EET 2024
+osgi-resource-locator-1.0.1.pom>internal-repository=
+osgi-resource-locator-1.0.1.pom>central=
+osgi-resource-locator-1.0.1.pom>=
+osgi-resource-locator-1.0.1.jar>internal-repository=
+osgi-resource-locator-1.0.1.jar>=
+osgi-resource-locator-1.0.1.jar>central=

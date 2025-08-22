@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:43 EET 2024
+slf4j-api-1.7.30.jar>=
+slf4j-api-1.7.30.pom>=
+slf4j-api-1.7.30.pom>central=
+slf4j-api-1.7.30.pom>internal-repository=

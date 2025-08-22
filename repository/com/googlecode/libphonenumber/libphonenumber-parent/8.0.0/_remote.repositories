@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:41 EET 2024
+libphonenumber-parent-8.0.0.pom>=
+libphonenumber-parent-8.0.0.pom>internal-repository=
+libphonenumber-parent-8.0.0.pom>central=

@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:15 EET 2024
+plexus-compiler-javac-2.13.0.jar>=
+plexus-compiler-javac-2.13.0.pom>internal-repository=
+plexus-compiler-javac-2.13.0.jar>internal-repository=
+plexus-compiler-javac-2.13.0.pom>central=
+plexus-compiler-javac-2.13.0.pom>=
+plexus-compiler-javac-2.13.0.jar>central=

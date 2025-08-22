@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>org.mule.fwk</groupId>
+        <artifactId>mule-framework-boms-parent</artifactId>
+        <version>0.6.0</version>
+    </parent>
+
+    <artifactId>mule-framework-no-services-bom</artifactId>
+    <name>Mule Framework Libraries BOM Without Services</name>
+    <description>A BOM project that provides all the implementation libraries required by the Mule Framework excluding services</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.mule.fwk</groupId>
+            <artifactId>mule-framework</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.mulesoft.mule.runtime</groupId>
+            <artifactId>mule-core-ee</artifactId>
+            <version>${muleVersion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.mulesoft.mule.runtime.modules</groupId>
+            <artifactId>mule-modules-all</artifactId>
+            <version>${muleVersion}</version>
+            <type>pom</type>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.mule.runtime.boot</groupId>
+                    <artifactId>mule-module-logging</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.mulesoft.mule.runtime.modules</groupId>
+                    <artifactId>mule-module-boot-ee</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.mulesoft.mule.runtime.modules</groupId>
+                    <artifactId>mule-module-license-impl-ee</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>org.mule.runtime</groupId>
+            <artifactId>mule-dwb-api</artifactId>
+        </dependency>
+        <!-- Exclude the actual commons-logging impl form the classpath -->
+		<dependency>
+		    <groupId>commons-logging</groupId>
+		    <artifactId>commons-logging</artifactId>
+		    <version>[1.0,)</version>
+		    <scope>provided</scope>
+		</dependency>
+    </dependencies>
+
+</project>

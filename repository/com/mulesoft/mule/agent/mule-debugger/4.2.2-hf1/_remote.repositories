@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:05 EET 2024
+mule-debugger-4.2.2-hf1-mule-server-plugin.jar>=
+mule-debugger-4.2.2-hf1.pom>=

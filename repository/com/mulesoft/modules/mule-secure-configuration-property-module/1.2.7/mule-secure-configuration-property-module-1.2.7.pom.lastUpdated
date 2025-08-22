@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:52:31 UTC 2025
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1742428351037
+@default-nexus3-https\://nexus3.build.msap.io/repository/maven-all/.lastUpdated=1742428350461
+https\://nexus3.build.msap.io/repository/maven-all/.error=Could not transfer artifact com.mulesoft.modules\:mule-secure-configuration-property-module\:pom\:1.2.7 from/to nexus3 (https\://nexus3.build.msap.io/repository/maven-all/)\: status code\: 401, reason phrase\: Unauthorized (401)

@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:52:38 UTC 2025
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1742428358038
+@default-nexus3-https\://nexus3.build.msap.io/repository/maven-all/.lastUpdated=1742428357977
+https\://repository.mulesoft.org/releases/.lastUpdated=1742428358100
+https\://nexus3.build.msap.io/repository/maven-all/.error=Could not transfer artifact org.mule.apikit\:raml-parser-interface-parent\:pom\:2.7.10 from/to nexus3 (https\://nexus3.build.msap.io/repository/maven-all/)\: status code\: 401, reason phrase\: Unauthorized (401)
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

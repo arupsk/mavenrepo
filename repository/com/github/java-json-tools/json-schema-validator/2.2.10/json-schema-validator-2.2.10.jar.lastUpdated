@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:28 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633808539
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633805973
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633808169
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact com.github.java-json-tools\:json-schema-validator\:jar\:2.2.10 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/com/github/java-json-tools/json-schema-validator/2.2.10/json-schema-validator-2.2.10.jar, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633807183
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

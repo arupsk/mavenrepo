@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:28 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633808552
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633805981
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633808175
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact com.damnhandy\:handy-uri-templates\:jar\:2.1.8 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/com/damnhandy/handy-uri-templates/2.1.8/handy-uri-templates-2.1.8.jar, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633807191
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:10 EET 2024
+surefire-shared-utils-3.1.2.jar>=
+surefire-shared-utils-3.1.2.pom>internal-repository=
+surefire-shared-utils-3.1.2.jar>central=
+surefire-shared-utils-3.1.2.pom>central=
+surefire-shared-utils-3.1.2.jar>internal-repository=
+surefire-shared-utils-3.1.2.pom>=

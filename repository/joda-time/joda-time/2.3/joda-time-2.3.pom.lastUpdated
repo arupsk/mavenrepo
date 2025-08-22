@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:02 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633782472
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633782185
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633782446
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact joda-time\:joda-time\:pom\:2.3 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/joda-time/joda-time/2.3/joda-time-2.3.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633782315
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

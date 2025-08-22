@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:51:48 EET 2024
+scala-library-2.12.15.pom>central=
+scala-library-2.12.15.jar>=
+scala-library-2.12.15.jar>central=
+scala-library-2.12.15.pom>=
+scala-library-2.12.15.pom>internal-repository=
+scala-library-2.12.15.jar>internal-repository=

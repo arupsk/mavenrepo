@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:08 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633788263
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633787979
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633788242
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact org.apache.ws.xmlschema\:xmlschema-core\:pom\:2.2.1 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/org/apache/ws/xmlschema/xmlschema-core/2.2.1/xmlschema-core-2.2.1.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633788111
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

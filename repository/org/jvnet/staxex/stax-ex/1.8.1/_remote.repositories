@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:38 EET 2024
+stax-ex-1.8.1.jar>internal-repository=
+stax-ex-1.8.1.jar>=
+stax-ex-1.8.1.pom>=
+stax-ex-1.8.1.pom>internal-repository=
+stax-ex-1.8.1.pom>central=
+stax-ex-1.8.1.jar>central=

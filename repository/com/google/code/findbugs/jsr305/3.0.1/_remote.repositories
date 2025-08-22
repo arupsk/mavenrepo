@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:30 EET 2024
+jsr305-3.0.1.jar>internal-repository=
+jsr305-3.0.1.pom>internal-repository=
+jsr305-3.0.1.pom>central=
+jsr305-3.0.1.pom>=

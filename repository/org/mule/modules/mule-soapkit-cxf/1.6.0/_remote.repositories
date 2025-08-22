@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:44 EET 2024
+mule-soapkit-cxf-1.6.0.jar>=
+mule-soapkit-cxf-1.6.0.pom>=

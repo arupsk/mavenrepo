@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:15 EET 2024
+org.eclipse.equinox.p2.touchpoint.eclipse-2.4.200.jar>=
+org.eclipse.equinox.p2.touchpoint.eclipse-2.4.200.pom>=

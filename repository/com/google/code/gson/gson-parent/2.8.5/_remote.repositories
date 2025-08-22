@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:21:00 EET 2024
+gson-parent-2.8.5.pom>=
+gson-parent-2.8.5.pom>central=
+gson-parent-2.8.5.pom>internal-repository=

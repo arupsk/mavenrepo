@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:02:52 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633772217
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633771925
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633772188
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact org.codehaus.plexus\:plexus\:pom\:2.0.7 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/org/codehaus/plexus/plexus/2.0.7/plexus-2.0.7.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633772055
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

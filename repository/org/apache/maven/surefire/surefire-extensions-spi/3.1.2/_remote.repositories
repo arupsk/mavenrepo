@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:25 EET 2024
+surefire-extensions-spi-3.1.2.jar>internal-repository=
+surefire-extensions-spi-3.1.2.pom>central=
+surefire-extensions-spi-3.1.2.jar>central=
+surefire-extensions-spi-3.1.2.jar>=
+surefire-extensions-spi-3.1.2.pom>=
+surefire-extensions-spi-3.1.2.pom>internal-repository=

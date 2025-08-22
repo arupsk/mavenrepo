@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 03 14:11:22 EET 2024
+mule-http-connector-1.9.3.pom>anypoint-exchange-v2=
+mule-http-connector-1.9.3-mule-plugin.jar>anypoint-exchange-v2=

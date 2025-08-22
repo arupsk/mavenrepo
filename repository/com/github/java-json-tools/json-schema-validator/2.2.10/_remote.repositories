@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:20 EET 2024
+json-schema-validator-2.2.10.jar>internal-repository=
+json-schema-validator-2.2.10.jar>central=
+json-schema-validator-2.2.10.pom>=
+json-schema-validator-2.2.10.pom>central=
+json-schema-validator-2.2.10.pom>internal-repository=
+json-schema-validator-2.2.10.jar>=

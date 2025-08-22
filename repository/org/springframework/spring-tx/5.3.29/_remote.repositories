@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:38 EET 2024
+spring-tx-5.3.29.pom>=
+spring-tx-5.3.29.pom>central=
+spring-tx-5.3.29.jar>central=
+spring-tx-5.3.29.jar>=

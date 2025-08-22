@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:51:49 EET 2024
+retry4j-0.15.0.jar>=
+retry4j-0.15.0.pom>=

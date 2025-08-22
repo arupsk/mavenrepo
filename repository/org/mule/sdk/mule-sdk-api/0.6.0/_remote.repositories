@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:51:48 EET 2024
+mule-sdk-api-0.6.0.jar>=
+mule-sdk-api-0.6.0.pom>=

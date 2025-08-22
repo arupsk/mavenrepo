@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:02:58 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633778033
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633777738
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633778002
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact net.java\:jvnet-parent\:pom\:5 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/net/java/jvnet-parent/5/jvnet-parent-5.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633777869
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

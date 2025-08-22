@@ -1,0 +1,11 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:53:12 UTC 2025
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1742428392069
+/home/gradle/.m2/repository/.error=Could not transfer artifact com.mchange\:c3p0\:jar\:0.9.5.5 from/to local-as-remote (/home/gradle/.m2/repository/)\: Cannot access /home/gradle/.m2/repository/ with type default using the available connector factories\: BasicRepositoryConnectorFactory
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1742428384294
+@default-local-as-remote-/home/gradle/.m2/repository/.lastUpdated=1742428390175
+@default-nexus3-https\://nexus3.build.msap.io/repository/maven-all/.lastUpdated=1742428377529
+https\://repository.mulesoft.org/releases/.lastUpdated=1742428390087
+https\://nexus3.build.msap.io/repository/maven-all/.error=Could not transfer artifact com.mchange\:c3p0\:jar\:0.9.5.5 from/to nexus3 (https\://nexus3.build.msap.io/repository/maven-all/)\: status code\: 401, reason phrase\: Unauthorized (401)
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

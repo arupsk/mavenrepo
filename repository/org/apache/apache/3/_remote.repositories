@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:43 EET 2024
+apache-3.pom>=
+apache-3.pom>central=
+apache-3.pom>internal-repository=

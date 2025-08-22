@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:36 EET 2024
+jaxb-runtime-2.3.2.pom>internal-repository=
+jaxb-runtime-2.3.2.jar>internal-repository=
+jaxb-runtime-2.3.2.jar>central=
+jaxb-runtime-2.3.2.pom>central=
+jaxb-runtime-2.3.2.jar>=
+jaxb-runtime-2.3.2.pom>=

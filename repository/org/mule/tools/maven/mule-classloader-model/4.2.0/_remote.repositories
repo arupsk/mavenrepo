@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:19 EET 2024
+mule-classloader-model-4.2.0.jar>=
+mule-classloader-model-4.2.0.pom>=

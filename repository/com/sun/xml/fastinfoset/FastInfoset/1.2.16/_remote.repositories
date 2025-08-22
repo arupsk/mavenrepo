@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:44 EET 2024
+FastInfoset-1.2.16.jar>internal-repository=
+FastInfoset-1.2.16.pom>internal-repository=
+FastInfoset-1.2.16.jar>central=
+FastInfoset-1.2.16.pom>central=
+FastInfoset-1.2.16.jar>=
+FastInfoset-1.2.16.pom>=

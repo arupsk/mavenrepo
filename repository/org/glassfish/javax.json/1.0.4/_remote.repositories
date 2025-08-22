@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:07 EET 2024
+javax.json-1.0.4.pom>internal-repository=
+javax.json-1.0.4.pom>=
+javax.json-1.0.4.jar>internal-repository=
+javax.json-1.0.4.pom>central=
+javax.json-1.0.4.jar>=
+javax.json-1.0.4.jar>central=

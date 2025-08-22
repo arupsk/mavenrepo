@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:29 EET 2024
+mule-module-autodiscovery-4.7.2.pom>=
+mule-module-autodiscovery-4.7.2.jar>=

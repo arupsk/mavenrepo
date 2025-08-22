@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:21:00 EET 2024
+plexus-utils-4.0.0.jar>central=
+plexus-utils-4.0.0.jar>=
+plexus-utils-4.0.0.pom>=

@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:30 EET 2024
+org.everit.json.schema-1.12.2.pom>internal-repository=
+org.everit.json.schema-1.12.2.jar>MuleSoft\ public=
+org.everit.json.schema-1.12.2.pom>=
+org.everit.json.schema-1.12.2.jar>internal-repository=
+org.everit.json.schema-1.12.2.pom>MuleSoft\ public=
+org.everit.json.schema-1.12.2.jar>=

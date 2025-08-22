@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:57 EET 2024
+snappy-0.4.jar>central=
+snappy-0.4.jar>=
+snappy-0.4.pom>=
+snappy-0.4.pom>central=
+snappy-0.4.jar>internal-repository=
+snappy-0.4.pom>internal-repository=

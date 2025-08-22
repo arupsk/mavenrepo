@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:03:00 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633780656
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633780358
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633780624
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact org.glassfish\:pom\:pom\:8 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/org/glassfish/pom/8/pom-8.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633780493
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

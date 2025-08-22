@@ -1,0 +1,15 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:53:56 UTC 2025
+https\://repository.mulesoft.org/releases/.error=
+https\://repository-master.mulesoft.org/nexus/content/repositories/releases/.lastUpdated=1742428392361
+@default-nexus3-https\://nexus3.build.msap.io/repository/maven-all/.lastUpdated=1742428436172
+https\://repository.mulesoft.org/releases/.lastUpdated=1742428390084
+https\://repo.maven.apache.org/maven2/.lastUpdated=1742428392064
+/home/gradle/.m2/repository/.error=Could not transfer artifact net.java.dev.stax-utils\:stax-utils\:jar\:20080702-osgi from/to local-as-remote (/home/gradle/.m2/repository/)\: Cannot access /home/gradle/.m2/repository/ with type default using the available connector factories\: BasicRepositoryConnectorFactory
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1742428384289
+https\://repository-master.mulesoft.org/nexus/content/repositories/releases/.error=
+@default-local-as-remote-/home/gradle/.m2/repository/.lastUpdated=1742428390173
+https\://repo.maven.apache.org/maven2/.error=
+https\://repository.mulesoft.org/nexus/content/repositories/public/.lastUpdated=1742428392622
+https\://nexus3.build.msap.io/repository/maven-all/.error=Could not transfer artifact net.java.dev.stax-utils\:stax-utils\:jar\:20080702-osgi from/to nexus3 (https\://nexus3.build.msap.io/repository/maven-all/)\: status code\: 401, reason phrase\: Unauthorized (401)
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

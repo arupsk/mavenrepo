@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:59 EET 2024
+javax.inject-1.jar>internal-repository=
+javax.inject-1.pom>central=
+javax.inject-1.jar>=
+javax.inject-1.pom>=
+javax.inject-1.pom>internal-repository=
+javax.inject-1.jar>central=

@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:18 EET 2024
+jakarta.inject-2.6.1.jar>=
+jakarta.inject-2.6.1.pom>=

@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:35 EET 2024
+txw2-2.3.2.jar>internal-repository=
+txw2-2.3.2.pom>central=
+txw2-2.3.2.jar>central=
+txw2-2.3.2.pom>internal-repository=
+txw2-2.3.2.jar>=
+txw2-2.3.2.pom>=

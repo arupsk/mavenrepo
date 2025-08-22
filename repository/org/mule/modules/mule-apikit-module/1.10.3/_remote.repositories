@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Oct 12 22:35:57 EEST 2024
+mule-apikit-module-1.10.3-mule-plugin.jar>anypoint-exchange-v3=
+mule-apikit-module-1.10.3.pom>anypoint-exchange-v2=
+mule-apikit-module-1.10.3.pom>anypoint-exchange-v3=
+mule-apikit-module-1.10.3-mule-plugin.jar>anypoint-exchange-v2=

@@ -1,0 +1,11 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Mar 19 23:52:44 UTC 2025
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1742428364863
+/home/gradle/.m2/repository/.error=Could not transfer artifact org.jetbrains.kotlin\:kotlin-reflect\:pom\:1.8.10 from/to local-as-remote (/home/gradle/.m2/repository/)\: Cannot access /home/gradle/.m2/repository/ with type default using the available connector factories\: BasicRepositoryConnectorFactory
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1742428364785
+@default-local-as-remote-/home/gradle/.m2/repository/.lastUpdated=1742428364853
+@default-nexus3-https\://nexus3.build.msap.io/repository/maven-all/.lastUpdated=1742428364718
+https\://repository.mulesoft.org/releases/.lastUpdated=1742428364852
+https\://nexus3.build.msap.io/repository/maven-all/.error=Could not transfer artifact org.jetbrains.kotlin\:kotlin-reflect\:pom\:1.8.10 from/to nexus3 (https\://nexus3.build.msap.io/repository/maven-all/)\: status code\: 401, reason phrase\: Unauthorized (401)
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

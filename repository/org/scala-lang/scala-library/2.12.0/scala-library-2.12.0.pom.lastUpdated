@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 11 11:02:42 EEST 2024
+https\://repository.mulesoft.org/releases/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1728633762464
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1728633762177
+@default-mulesoft-private-https\://repository.mulesoft.org/nexus/content/repositories/private/.lastUpdated=1728633762434
+https\://repository.mulesoft.org/nexus/content/repositories/private/.error=Could not transfer artifact org.scala-lang\:scala-library\:pom\:2.12.0 from/to mulesoft-private (https\://repository.mulesoft.org/nexus/content/repositories/private/)\: authentication failed for https\://repository.mulesoft.org/nexus/content/repositories/private/org/scala-lang/scala-library/2.12.0/scala-library-2.12.0.pom, status\: 401 Unauthorized
+https\://repository.mulesoft.org/releases/.lastUpdated=1728633762304
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.error=

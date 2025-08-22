@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:45 EET 2024
+ant-parent-1.10.5.pom>=
+ant-parent-1.10.5.pom>internal-repository=

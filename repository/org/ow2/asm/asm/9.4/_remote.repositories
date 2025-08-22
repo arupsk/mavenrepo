@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:20 EET 2024
+asm-9.4.jar>internal-repository=
+asm-9.4.pom>central=
+asm-9.4.pom>=
+asm-9.4.jar>=
+asm-9.4.pom>internal-repository=
+asm-9.4.jar>central=

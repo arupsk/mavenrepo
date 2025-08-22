@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:31 EET 2024
+mule-wsdl-parser-1.4.7.jar>=
+mule-wsdl-parser-1.4.7.pom>=

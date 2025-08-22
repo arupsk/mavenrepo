@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 15:20:33 EET 2024
+maven-artifact-3.9.6.jar>central=
+maven-artifact-3.9.6.jar>=
+maven-artifact-3.9.6.pom>=
+maven-artifact-3.9.6.pom>central=

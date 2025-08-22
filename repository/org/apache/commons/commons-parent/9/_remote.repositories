@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Nov 13 11:52:41 EET 2024
+commons-parent-9.pom>central=
+commons-parent-9.pom>=
+commons-parent-9.pom>internal-repository=

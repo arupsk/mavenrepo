@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed May 21 04:49:00 UTC 2025
+https\://maven.anypoint.mulesoft.com/api/v2/maven/.lastUpdated=1747802940608
+@default-nexus3-https\://nexus3.build.msap.io/repository/maven-all/.lastUpdated=1747802933244
+https\://nexus3.build.msap.io/repository/maven-all/.error=Could not transfer artifact com.mulesoft.connector\:mule-mcp-connector\:jar\:mule-plugin\:0.1.0-BETA from/to nexus3 (https\://nexus3.build.msap.io/repository/maven-all/)\: status code\: 401, reason phrase\: Unauthorized (401)
